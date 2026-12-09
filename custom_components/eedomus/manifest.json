@@ -1,7 +1,7 @@
 {
     "domain": "eedomus",
     "name": "Eedomus Integration",
-    "version": "0.15.7",
+    "version": "0.15.8",
     "documentation": "https://github.com/Dan4Jer/hass-eedomus/blob/main/docs/OPTIONS_DOCUMENTATION.md",
     "issue_tracker": "https://github.com/Dan4Jer/hass-eedomus/issues",
     "category": "Hub",
@@ -10,7 +10,9 @@
         "requests>=2.34.2",
         "yarl>=1.23.0"
     ],
-    "codeowners": ["@Dan4Jer"],
+    "codeowners": [
+        "@Dan4Jer"
+    ],
     "iot_class": "local_polling",
     "config_flow": true,
     "options_flow": true,
@@ -18,5 +20,7 @@
     "logo": "https://raw.githubusercontent.com/Dan4Jer/hass-eedomus/main/icons/eedomus.png",
     "render_icon": true,
     "dependencies": [],
-    "language": ["fr"]
+    "language": [
+        "fr"
+    ]
 }

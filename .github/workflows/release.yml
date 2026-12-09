@@ -68,15 +68,13 @@ jobs:
           echo "Package contains required files"
 
       - name: Create GitHub Release
-        # No hardcoded name/body: the release notes are authored
-        # per-release (see the v0.15.x notes) - softprops overwrites
-        # the body of an existing release when `body` is provided,
-        # which erased hand-written notes once (v0.15.1, 2026-10-06).
-        # The action still attaches the HACS package; the release
-        # title and notes are filled after the workflow runs.
+        # The release body is attached at build time from the versioned notes
+        # file (docs/release_notes_<tag>.md), so the notes always match the tag.
+        # The release title is set after the workflow runs.
         uses: softprops/action-gh-release@v3
         with:
           tag_name: ${ github.ref_name ${
+          body_path: docs/release_notes_${ github.ref_name ${.md
           files: ${ steps.package.outputs.package ${
           draft: false
           prerelease: false
